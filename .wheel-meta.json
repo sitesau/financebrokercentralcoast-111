@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1045,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-111",
+  "project": "mortgage-broker-central-coast-before-you-start-3a63fea61b557812",
+  "parent_t1_ref": "financebrokercentralcoast-154",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast before you start",
+  "intended_url": "https://sitesau.github.io/financebrokercentralcoast-111/",
+  "tier": "T2",
+  "writeback_nonce": "ada212dcae307006",
+  "links": [
+    {
+      "target_url": "http://mortgage-broker-central-coast-glossary-5d6a913c18df77430fad5df1.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "this mortgage broker central coast glossary guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
